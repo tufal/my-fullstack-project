@@ -26,7 +26,7 @@ const Navbar = () => {
         headers: token ? { Authorization: `Bearer ${token}` } : undefined,
       })
       .then((response) => {
-        if (!active) return;
+        if (!active && req.cookies == null) return;
         setUser(response.data.user);
         setIsAuthenticated(true);
         setIsAdmin(response.data.admin === true);
