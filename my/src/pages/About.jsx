@@ -83,7 +83,16 @@ const About = () => {
           background: #fff; transition: transform .2s ease, box-shadow .2s ease;
         }
         .about-card:hover { transform: translateY(-5px); box-shadow: 0 1rem 2.5rem rgba(27, 48, 86, .12) !important; }
-        .about-card-image { height: 230px; padding: 1rem; background: #f7f9fc; object-fit: contain; }
+        .about-card-image {
+          display: block;
+          width: 100%;
+          height: auto;
+          aspect-ratio: 4 / 3;
+          padding: 1.25rem;
+          background: linear-gradient(145deg, #f8faff, #f1f5fb);
+          object-fit: contain;
+          object-position: center;
+        }
         .about-card .card-body { padding: 1.25rem; }
         .about-card .card-title { color: #17233c; font-weight: 700; }
         .about-description { display: -webkit-box; overflow: hidden; min-height: 3rem; color: #68758a; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
