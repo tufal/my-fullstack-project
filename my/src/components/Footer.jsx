@@ -51,6 +51,7 @@ export default function Footer() {
               id="newsletter-email"
               type="email"
               placeholder="Your email address"
+              className="site-footer__input mb-2 p-4"
               required
             />
             <button type="submit">Subscribe</button>
